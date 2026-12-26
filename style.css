@@ -1,0 +1,32 @@
+:root{--bg:#faf6f0;--card:#fff;--text:#2b1d14;--muted:#75655a;--brand:#7a4a28}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+header{position:sticky;top:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:14px 6%;background:var(--card);box-shadow:0 1px 8px #0001}
+nav{display:flex;gap:18px}
+a{color:var(--brand);text-decoration:none}
+.hero{text-align:center;padding:80px 6%;background:linear-gradient(135deg,#3b2415,#8a5a34);color:#fff}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);margin:0}
+main{width:min(1000px,90%);margin:auto}
+section{scroll-margin-top:70px}
+h2{margin-top:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 4px 18px #0000000d;display:flex;flex-direction:column}
+.card h3{margin:0}
+.card p{color:var(--muted);margin:4px 0 14px}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+button,.button{font:inherit;border:0;border-radius:999px;background:var(--brand);color:#fff;padding:9px 20px;cursor:pointer;display:inline-block}
+.hero .button{background:#fff;color:var(--brand)}
+#filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+#filters button{background:var(--card);color:var(--text);border:1px solid #0002}
+#filters button[aria-pressed=true]{background:var(--brand);color:#fff}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #0001}
+.line button{padding:2px 12px}
+.total{font-size:1.3rem;font-weight:700}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+input{display:block;font:inherit;padding:9px 12px;border:1px solid #0003;border-radius:8px}
+#status{font-weight:600}
+footer{text-align:center;color:var(--muted);padding:40px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:10px;border:1px solid #0002;text-align:left}
